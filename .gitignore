@@ -1,0 +1,5 @@
+# 公開するのは index.html と sw.js だけ（Excel・引き継ぎメモ・サーバー用ファイルは公開しない）
+*
+!.gitignore
+!index.html
+!sw.js
